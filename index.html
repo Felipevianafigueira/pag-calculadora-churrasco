@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Calculadora de Churrasco </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="cabecalho">
+        <div class="container-cabecalho">
+            <h1>Calculadora de Churrasco</h1>
+        </div>
+    </header>
+    <main class="principal">
+        <section class="secao-calculadora">
+            <h2> &#x1F356; Calculadora de Churrasco </h2>
+            <p>O cálculo considera a quantidade de pessoas e a média de quanto um indivíduo come de carne. Com isso,
+                indique:</p>
+            <div class="container-formulario">
+                <div class="itens">
+                    <label>Número de Pessoas</label>
+                    <input type="number" name="0" id="qtdepessoas">
+                </div>
+                <div class="itens">
+                    <label>Consumo Médio/Pessoa (g)</label>
+                    <input type="number" name="0" id="consumo">
+                </div>
+            </div>
+            <button onclick="calcular()"> Calcular Total </button>
+            <div class="resultado" id="result">
+                <p>Quantidade Total: 0kg</p>
+            </div>
+            <script>
+                function calcular() {
+                    let consumo = Number(document.getElementById("consumo").value)
+                    let npessoa = Number(document.getElementById("qtdepessoas").value)
+
+                    let consumototal = (consumo * npessoa) / 1000
+
+                    document.getElementById("result").innerText = "Quantidade Total: " + consumototal + "kg"
+                }
+            </script>
+        </section>
+    </main>
+</body>
+
+</html>
