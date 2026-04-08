@@ -7,7 +7,7 @@ body {
 .cabecalho {
     text-align: center;
     padding: 40px;
-    border-bottom: 3px dashed #1e1e1e;
+    border-bottom: 3px solid #ff9d00;
     background-color: #ffcc7b;
 }
 
@@ -41,14 +41,21 @@ main {
     display: flex;
     flex-direction: column;
     align-items: baseline;
-    border: 2px solid red;
+    border: 1px solid #919191;
+    border-radius: 12px;
     padding: 20px;
     margin: 0 0 20px;
+    background-color: #ffffff;
+    
 }       
 
 .itens {
     display: flex;
     flex-direction: column;
+    margin-bottom: 10px;
+}
+
+.itens label{
     margin-bottom: 10px;
 }
 
@@ -65,10 +72,14 @@ button {
     border: 1px solid #919191;
     border-radius: 12px;
     cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #e6e6e6;
 }
 
 .resultado {
-    border: 2px solid #1e1e1e;
     border-radius: 12px;
     margin: 0 auto 10px;
     background-color: #ed3535;
